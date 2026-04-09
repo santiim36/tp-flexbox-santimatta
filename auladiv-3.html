@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auladiv</title>
+    <style>
+        div{
+            background-color: rgb(134, 230, 230);
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 0;
+            height: 100px;
+            
+            
+
+            
+        }
+        main{
+            flex-direction: row;
+            flex: 1 1 0 ;
+            display: flex;
+            gap: 3px;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div>Solo tengo una linea</div>
+        <div>Este texto ocupa algo mas del de al lado 
+            <p>Son dos lineas</p> 
+        </div>
+        <div>Este es más largo que los otros dos y ocupa más líneas
+<p>Pero todos estos bloques tienen la misma altura y anchura, crecen o de contraen para repartirse el ancho disponible</p>
+        </div>
+    </main>
+</body>
+</html>
